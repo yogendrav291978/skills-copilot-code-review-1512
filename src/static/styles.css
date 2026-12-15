@@ -50,6 +50,17 @@ body {
   font-size: 0.9rem;
 }
 
+.announcement-banner {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-dark);
+  background-color: var(--secondary-light);
+  border: 1px solid var(--secondary);
+  border-radius: 5px;
+}
+
 header {
   text-align: center;
   padding: 12px 0;
